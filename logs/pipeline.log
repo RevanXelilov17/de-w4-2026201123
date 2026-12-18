@@ -27,3 +27,7 @@
 2026-12-19 00:48:37,608 | INFO | Request | page=8 | attempt=1 | status=200
 2026-12-19 00:48:37,611 | INFO | Saved | page=8 | records=4 | file=C:\Windows\System32\de-w4\bronze\2026-11-03\page_8.json
 2026-12-19 00:48:37,612 | INFO | Extraction finished | date=2026-11-03 | total_records=144 | total_pages=8
+2026-12-19 00:52:42,559 | INFO | Silver transformation completed
+2026-12-19 00:52:42,559 | INFO | Date: 2026-11-03
+2026-12-19 00:52:42,562 | INFO | Total records: 144
+2026-12-19 00:52:42,562 | INFO | Output: C:\Windows\System32\de-w4\silver\2026-11-03\readings.parquet
