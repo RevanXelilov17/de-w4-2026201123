@@ -1,0 +1,29 @@
+2026-12-19 00:47:56,229 | INFO | Request | page=1 | attempt=1 | status=200
+2026-12-19 00:47:56,232 | INFO | Saved | page=1 | records=20 | file=C:\Windows\System32\de-w4\bronze\2026-11-03\page_1.json
+2026-12-19 00:47:58,277 | INFO | Request | page=2 | attempt=1 | status=200
+2026-12-19 00:47:58,279 | INFO | Saved | page=2 | records=20 | file=C:\Windows\System32\de-w4\bronze\2026-11-03\page_2.json
+2026-12-19 00:48:00,321 | INFO | Request | page=3 | attempt=1 | status=429
+2026-12-19 00:48:00,322 | WARNING | Retry | page=3 | status=429 | wait=2.00 seconds
+2026-12-19 00:48:04,383 | INFO | Request | page=3 | attempt=2 | status=503
+2026-12-19 00:48:04,384 | WARNING | Retry | page=3 | status=503 | wait=2.24 seconds
+2026-12-19 00:48:08,718 | INFO | Request | page=3 | attempt=3 | status=200
+2026-12-19 00:48:08,722 | INFO | Saved | page=3 | records=20 | file=C:\Windows\System32\de-w4\bronze\2026-11-03\page_3.json
+2026-12-19 00:48:10,771 | INFO | Request | page=4 | attempt=1 | status=503
+2026-12-19 00:48:10,783 | WARNING | Retry | page=4 | status=503 | wait=1.77 seconds
+2026-12-19 00:48:14,617 | INFO | Request | page=4 | attempt=2 | status=200
+2026-12-19 00:48:14,621 | INFO | Saved | page=4 | records=20 | file=C:\Windows\System32\de-w4\bronze\2026-11-03\page_4.json
+2026-12-19 00:48:16,688 | INFO | Request | page=5 | attempt=1 | status=200
+2026-12-19 00:48:16,693 | INFO | Saved | page=5 | records=20 | file=C:\Windows\System32\de-w4\bronze\2026-11-03\page_5.json
+2026-12-19 00:48:18,734 | INFO | Request | page=6 | attempt=1 | status=200
+2026-12-19 00:48:18,736 | INFO | Saved | page=6 | records=20 | file=C:\Windows\System32\de-w4\bronze\2026-11-03\page_6.json
+2026-12-19 00:48:20,802 | INFO | Request | page=7 | attempt=1 | status=503
+2026-12-19 00:48:20,802 | WARNING | Retry | page=7 | status=503 | wait=1.81 seconds
+2026-12-19 00:48:24,662 | INFO | Request | page=7 | attempt=2 | status=429
+2026-12-19 00:48:24,662 | WARNING | Retry | page=7 | status=429 | wait=2.23 seconds
+2026-12-19 00:48:28,953 | INFO | Request | page=7 | attempt=3 | status=503
+2026-12-19 00:48:28,954 | WARNING | Retry | page=7 | status=503 | wait=4.54 seconds
+2026-12-19 00:48:35,548 | INFO | Request | page=7 | attempt=4 | status=200
+2026-12-19 00:48:35,551 | INFO | Saved | page=7 | records=20 | file=C:\Windows\System32\de-w4\bronze\2026-11-03\page_7.json
+2026-12-19 00:48:37,608 | INFO | Request | page=8 | attempt=1 | status=200
+2026-12-19 00:48:37,611 | INFO | Saved | page=8 | records=4 | file=C:\Windows\System32\de-w4\bronze\2026-11-03\page_8.json
+2026-12-19 00:48:37,612 | INFO | Extraction finished | date=2026-11-03 | total_records=144 | total_pages=8
