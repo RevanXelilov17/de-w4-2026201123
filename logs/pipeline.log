@@ -31,3 +31,9 @@
 2026-12-19 00:52:42,559 | INFO | Date: 2026-11-03
 2026-12-19 00:52:42,562 | INFO | Total records: 144
 2026-12-19 00:52:42,562 | INFO | Output: C:\Windows\System32\de-w4\silver\2026-11-03\readings.parquet
+2026-12-19 00:54:47,567 | INFO | Gold load completed | date=2026-11-03
+2026-12-19 00:54:47,568 | INFO | Sensors loaded: 6
+2026-12-19 00:54:47,570 | INFO | Database: C:\Windows\System32\de-w4\gold\pipeline.duckdb
+2026-12-19 00:55:33,737 | INFO | Gold load completed | date=2026-11-03
+2026-12-19 00:55:33,738 | INFO | Sensors loaded: 6
+2026-12-19 00:55:33,740 | INFO | Database: C:\Windows\System32\de-w4\gold\pipeline.duckdb
